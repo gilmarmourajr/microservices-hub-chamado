@@ -1,0 +1,2 @@
+INSERT INTO tb_equipe_resgate(nome, quantidade_integrantes, status) VALUES ('Fiapers', 5, 'DISPONIVEL');
+INSERT INTO tb_equipe_resgate(nome, quantidade_integrantes, status) VALUES ('Teachers', 8, 'DISPONIVEL');
